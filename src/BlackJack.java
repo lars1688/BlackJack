@@ -181,6 +181,7 @@ public class BlackJack {
                 deck.add(card);
             }
         }
+        
         System.out.println("Build Deck:");
         System.out.println(deck.toString());
     }
